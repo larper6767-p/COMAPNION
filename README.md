@@ -5,7 +5,7 @@ persistent memory, and a Live2D/sprite pet.
 
 ## Start here
 
-| I want to... | Read |
+| how to setup | Read |
 |---|---|
 | Set up and run Evelyn | [READMES/README_FIRST.md](READMES/README_FIRST.md) |
 | See features, commands, and configuration | [READMES/README.md](READMES/README.md) |
